@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script> 
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+
+        <nav class="navbar">
+            <a href="#home" style="--i:1" class="active">Home</a>
+            <a href="#about" style="--i:2">About</a>
+            <a href="#skills" style="--i:3">Skills</a>
+            <a href="#education" style="--i:4">Education</a>
+            <a href="#project" style="--i:5">Project</a>
+            <a href="#contact" style="--i:6">Contact</a>
+        </nav>
+
+    </header>
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Sermathurai</h1>
+            <h3>And I'm a <span class="text"></span></h3>
+
+            <div class="home-scl">
+                <a href="#" style="--i:6"><i class='bx bxl-linkedin'></i></a>
+                <a href="#" style="--i:7"><i class='bx bxl-instagram'></i></a>
+                <a href="#" style="--i:8"><i class='bx bxl-facebook'></i></a>
+                <a href="#" style="--i:9"><i class='bx bxl-github'></i></a>
+            </div>
+            <a href="#" class="btn-box">More About Me</a>
+        </div>
+        <img src="image1.jpeg" class="image">
+    </section>
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-img">
+                <img src="image2.jpeg" alt="Sermathurai img">
+            </div>
+            <div class="about-text">
+              <h2>About</h2>
+                 <p>I am Sermathurai G, an MCA graduate and <br>aspiring Python Full Stack Developer with a strong<br> interest in Web Development and AI-based applications.
+                <br>Skilled in Python, HTML, CSS, JavaScript, React, SQL and MySQL.</p>
+            </div>
+        </div>
+    </section>
+    <section class="skills" id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-brands fa-react"></i>
+                <h3>React</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>SQL</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>MySQL</h3>
+            </div>
+        </div>
+    </section>
+<section id="education" class="education">
+  <h2 class="edu-title">Education</span></h2>
+
+  <div class="timeline">
+
+    <!-- MCA -->
+    <div class="timeline-item">
+      <div class="timeline-icon">🏆</div>
+
+      <div class="timeline-card">
+        <div class="meta">
+          <span>2023 – 2025</span>
+          <span>📍 Chennai, TN</span>
+        </div>
+
+        <h3>Master of Computer Applications (MCA)</h3>
+        <h4>Sri Muthukumaran Institute of Technology</h4>
+        <p class="university">Anna University</p>
+
+        <p class="desc">
+          Advanced post-graduate studies focusing on Python, full-stack development,
+          databases, and software engineering.
+        </p>
+
+        <div class="tags">
+          <span>CGPA: 8.2</span>
+          <span>Post Graduation</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BSc -->
+    <div class="timeline-item">
+      <div class="timeline-icon">🏆</div>
+
+      <div class="timeline-card">
+        <div class="meta">
+          <span>2020 – 2023</span>
+          <span>📍 Kanyakumari, TN</span>
+        </div>
+
+        <h3>B.Sc Chemistry</h3>
+        <h4>Government Arts and Science College</h4>
+        <p class="university">Manonmaniam Sundaranar University</p>
+
+        <p class="desc">
+          Undergraduate studies with strong analytical, problem-solving
+          and scientific reasoning skills.
+        </p>
+
+        <div class="tags">
+          <span>CGPA: 8.3</span>
+          <span>Under Graduation</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>   
+<section id="project" class="project-section">
+  <h2 class="project-title">Projects</h2>
+
+  <div class="project-card">
+
+    <!-- Project Image -->
+    <div class="project-image">
+      <img src="image3.jpg" alt="AI Criminal Identification">
+    </div>
+
+    <!-- Project Content -->
+    <div class="project-content">
+      <h3>AI-Driven Criminal Identification System</h3>
+
+      <p>
+        Developed an AI-based Criminal Identification System using deep learning and 
+        facial recognition techniques to detect and identify criminals from
+        surveillance images and CCTV footage. Used Python, OpenCV YOLOv8, and CNN 
+        for face detection and recognition.
+      </p>
+
+      <div class="tech-stack">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>OpenCV</span>
+        <span>YOLOv8</span>
+        <span>CNN</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>MySQL</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="project-card">
+
+    <!-- Project Image -->
+    <div class="project-image">
+      <img src="image4.jpg" alt="Contact Management System">
+    </div>
+
+    <!-- Project Content -->
+    <div class="project-content">
+      <h3>Contact Management System</h3>
+
+      <p>
+        Developed a web application using Python(Django) to manage contact details 
+        with full CRUD functionality (Create, Read, Update, Delete). Designed
+        the user interface using HTML and CSS, and used SQLite for storing
+        and manage data.
+      </p> 
+
+      <div class="tech-stack">
+        <span>Python(Django)</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>SQLite</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <h2 class="contact-title">Contact Form<span>➤</span></h2>
+
+  <div class="contact-glass">
+    
+    <form id="contact-form">
+      <div class="field">
+        <span>👤</span>
+        <input type="text" name="name" placeholder="Your Name" required>
+      </div>
+
+      <div class="field">
+        <span>📧</span>
+        <input type="email" name="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="field">
+        <span>✏️</span>
+        <input type="text" name="subject" placeholder="Subject">
+      </div>
+
+      <div class="field textarea">
+        <span>✏️</span>
+        <textarea name="message" rows="4" placeholder="Message"></textarea>
+      </div>
+
+      <button type="submit">🚀 Send Message</button>
+    </form>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script src="main.js"></script>
+  
+</body>
